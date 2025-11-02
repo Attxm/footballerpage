@@ -1,0 +1,154 @@
+/* การตั้งค่าทั่วไป (Minimal & Clean) */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* แนะนำให้ใช้ Font ที่ดูสปอร์ตและชัดเจน */
+    font-family: 'Arial', sans-serif; 
+}
+
+/* สีหลักของ Theme: */
+/* สีพื้นหลัง: #f9f9f9 (ขาวนวล) */
+/* สีข้อความ: #333 (เทาเข้ม) */
+/* Accent 1 (สีแดงสเปน): #E30613 */
+/* Accent 2 (สีทองสเปน): #FFC400 */
+
+body {
+    background-color: #f9f9f9; 
+    color: #333;
+    line-height: 1.6;
+}
+
+/* 1. หัวข้อ (Header) - ใช้สีแดงและทอง */
+header {
+    background-color: #E30613; /* สีแดงสเปน */
+    color: #ffffff;
+    padding: 30px 20px;
+    text-align: center;
+    border-bottom: 5px solid #FFC400; /* เส้นแบ่งสีทองสเปน */
+}
+
+header h1 {
+    font-size: 2.2em;
+    margin-bottom: 3px;
+    font-weight: 700;
+}
+
+header p {
+    color: #f0f0f0; /* สีเทาอ่อน */
+    font-size: 0.9em;
+}
+
+/* 2. โครงสร้างหลัก */
+main {
+    padding: 20px 10px;
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+/* 3. Profile Card - เน้นความสะอาดตา */
+.profile-card {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px; 
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05); 
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.image-container {
+    margin-bottom: 20px;
+}
+
+.profile-img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #E30613; /* กรอบสีแดงสเปน */
+    transition: all 0.3s ease;
+}
+
+.profile-img:hover {
+    transform: scale(1.05);
+}
+
+.info-box {
+    width: 100%;
+    max-width: 400px;
+    padding-top: 15px;
+}
+
+.info-box h2 {
+    color: #E30613; /* ใช้สีแดงสเปน */
+    margin-bottom: 10px;
+    font-size: 1.5em;
+}
+
+.position {
+    font-size: 1em;
+    font-weight: 600;
+    color: #333; /* เน้นด้วยสีดำ/เทาเข้ม */
+}
+
+.info-box p {
+    margin-bottom: 5px;
+}
+
+/* 4. ส่วนความสำเร็จ (Achievements) */
+.achievements {
+    background-color: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    margin-bottom: 20px;
+    border-left: 5px solid #FFC400; /* เน้นด้วยสีทองสเปน */
+}
+
+.achievements h2 {
+    color: #E30613; /* ใช้สีแดงสเปน */
+    margin-bottom: 15px;
+    border-bottom: 1px dashed #ccc; 
+    padding-bottom: 8px;
+}
+
+.achievements ul {
+    list-style: none;
+    padding: 0;
+}
+
+.achievements li {
+    padding: 8px 0;
+    border-bottom: 1px dotted #e0e0e0;
+    text-align: left;
+    color: #444;
+}
+
+/* 5. สไตล์การเล่น (Quote) */
+.style {
+    padding: 20px;
+    background-color: #f0f0f0; /* พื้นหลังสีเทาอ่อน */
+    color: #333;
+    border-radius: 8px;
+    text-align: left;
+}
+
+.quote-box {
+    font-style: italic;
+    font-size: 1.1em;
+    padding-left: 15px;
+    border-left: 3px solid #E30613; /* เน้นด้วยสีแดงสเปน */
+    margin-top: 10px;
+}
+
+/* 6. ส่วนท้าย (Footer) */
+footer {
+    background-color: #333; /* สีดำ/เทาเข้ม */
+    color: #FFC400; /* ใช้สีทองสเปนเป็นสีข้อความ */
+    text-align: center;
+    padding: 12px 0;
+    margin-top: 30px;
+}
